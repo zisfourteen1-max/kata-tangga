@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kata Tangga — Word Ladder Arcade</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+
+  <!-- ============ START / HOW TO PLAY ============ -->
+  <section id="screen-start" class="screen">
+    <p class="kicker">A WORD-LADDER ARCADE</p>
+    <h1 class="logo">KATA<br>TANGGA</h1>
+    <p class="tagline">Climb from one word to another — one letter at a time.</p>
+
+    <div class="howto">
+      <h2>HOW TO PLAY</h2>
+      <ol>
+        <li><b>Climb the ladder:</b> change <b>exactly one letter</b> to make a new real English word. <span class="example">COLD → BOLD → BOND → BAND → SAND</span></li>
+        <li><b>Beat the clock:</b> each round gives you 75–105 seconds. A wrong word costs <b>−5s</b>.</li>
+        <li><b>Watch the frozen letter:</b> one slot is 🔒 locked every round — that letter can never change.</li>
+        <li><b>Hunt the golden rung:</b> pass through the hidden middle word of the shortest path for <b>+50</b>.</li>
+        <li><b>Score:</b> 100 per finished ladder, −10 per step over the best, +1 per second left, +25 perfect-streak bonus.</li>
+      </ol>
+      <p class="controls"><b>CONTROLS</b> — type the next word and press <kbd>Enter</kbd> (or click GO). Mouse works for every button. 8 rounds, 4-letter words, no dictionary needed — the list is built in.</p>
+    </div>
+
+    <button id="start-btn" class="big-btn">▶ START CLIMBING</button>
+    <p class="foot">8 rounds · 4-letter words · one letter per step</p>
+  </section>
+
+  <!-- ============ PLAY ============ -->
+  <section id="screen-play" class="screen hidden">
+    <header class="hud">
+      <span id="round-label">ROUND 1 OF 8</span>
+      <span id="score-now">SCORE 0</span>
+      <button id="mute-btn" class="mini-btn">🔊 Sound on</button>
+    </header>
+
+    <div id="clock-wrap"></div>
+
+    <div class="ladder-goal">
+      <div class="goal-col">
+        <p class="goal-label">YOU ARE HERE</p>
+        <div id="current-word"></div>
+      </div>
+      <div class="goal-arrow">↓<br>CLIMB TO</div>
+      <div class="goal-col">
+        <p class="goal-label">TARGET</p>
+        <div id="target-word"></div>
+      </div>
+    </div>
+
+    <p id="frozen-note" class="frozen-note"></p>
+    <p id="golden-hint" class="golden-hint"></p>
+
+    <div class="guess-row">
+      <input id="guess-input" type="text" maxlength="4" autocomplete="off"
+             autocapitalize="characters" spellcheck="false"
+             placeholder="TYPE NEXT WORD" aria-label="Next word">
+      <button id="guess-btn" class="go-btn">GO ↵</button>
+      <button id="hint-btn" class="mini-btn">💡 Hint −5s</button>
+    </div>
+
+    <div id="feedback-wrap"></div>
+
+    <div class="chain-box">
+      <h3>YOUR LADDER <span id="steps-now"></span></h3>
+      <ol id="chain-list" class="chain-list"></ol>
+    </div>
+  </section>
+
+  <!-- ============ ROUND END ============ -->
+  <section id="screen-roundEnd" class="screen hidden">
+    <h2 id="end-title" class="end-title"></h2>
+    <div id="end-stats"></div>
+    <button id="next-btn" class="big-btn">NEXT ROUND →</button>
+  </section>
+
+  <!-- ============ GAME OVER ============ -->
+  <section id="screen-gameOver" class="screen hidden">
+    <p class="kicker">ALL 8 LADDERS CLIMBED</p>
+    <h2 class="final-label">FINAL SCORE</h2>
+    <p id="final-score" class="final-score">0</p>
+    <p id="final-note" class="final-note"></p>
+    <button id="play-again-btn" class="big-btn">↻ PLAY AGAIN</button>
+    <button id="howto-btn" class="ghost-btn">How to play</button>
+  </section>
+
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
