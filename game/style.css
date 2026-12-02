@@ -12,7 +12,7 @@ body {
   font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
 }
 
-.app { max-width: 860px; margin: 0 auto; padding: 28px 20px 40px; }
+.app { max-width: 860px; margin: 0 auto; padding: 14px 20px 30px; }
 .hidden { display: none !important; }
 .screen { text-align: center; }
 
@@ -25,30 +25,30 @@ body {
 }
 
 .logo {
-  font-size: 84px;
+  font-size: 62px;
   line-height: 0.95;
-  margin: 4px 0 8px;
+  margin: 2px 0 6px;
   color: #7a4a06;
   text-shadow: 3px 3px 0 #ffd97a;
   letter-spacing: 0.04em;
 }
 
-.tagline { font-size: 19px; margin: 4px 0 18px; color: #5a4632; }
+.tagline { font-size: 19px; margin: 4px 0 12px; color: #5a4632; }
 
 .howto {
   background: #fffaf0;
   border: 2px solid #d9b96a;
   border-radius: 14px;
   text-align: left;
-  padding: 18px 24px;
-  margin: 0 auto 20px;
+  padding: 14px 22px;
+  margin: 0 auto 14px;
   max-width: 680px;
   box-shadow: 0 4px 0 #d9b96a;
 }
 
-.howto h2 { margin: 0 0 10px; font-size: 20px; color: #7a4a06; letter-spacing: 0.12em; }
-.howto ol { margin: 0; padding-left: 22px; font-size: 16.5px; line-height: 1.55; }
-.howto li { margin-bottom: 8px; }
+.howto h2 { margin: 0 0 8px; font-size: 20px; color: #7a4a06; letter-spacing: 0.12em; }
+.howto ol { margin: 0; padding-left: 22px; font-size: 16px; line-height: 1.5; }
+.howto li { margin-bottom: 6px; }
 .example {
   display: block;
   margin-top: 4px;
@@ -75,7 +75,7 @@ body {
   background: #1d6b34;
   border: none;
   border-radius: 12px;
-  padding: 15px 34px;
+  padding: 13px 30px;
   cursor: pointer;
   box-shadow: 0 5px 0 #124a22;
 }
@@ -88,7 +88,7 @@ body {
   border-radius: 10px; padding: 9px 20px; cursor: pointer;
 }
 
-.foot { color: #8a6f4d; font-size: 14px; margin-top: 14px; }
+.foot { color: #8a6f4d; font-size: 14px; margin-top: 10px; }
 
 /* ---- play screen ---- */
 .hud {
